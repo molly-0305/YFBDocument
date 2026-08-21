@@ -59,6 +59,26 @@ export function DocPage() {
 
   const closePreview = useCallback(() => setPreview(null), []);
 
+  // 开发态：static/img 变更后给页面图片加时间戳，立刻显示新图（类似 Docusaurus）
+  useEffect(() => {
+    if (!import.meta.hot) return;
+    const onAssetsUpdate = (data?: { t?: number }) => {
+      const t = data?.t || Date.now();
+      const root = markdownRef.current;
+      if (!root) return;
+      root.querySelectorAll('img').forEach((img) => {
+        const raw = img.getAttribute('src');
+        if (!raw || !raw.includes('/content/assets/')) return;
+        const base = raw.replace(/([?&])t=\d+/g, '').replace(/[?&]$/, '');
+        img.setAttribute('src', `${base}${base.includes('?') ? '&' : '?'}t=${t}`);
+      });
+    };
+    import.meta.hot.on('assets:update', onAssetsUpdate);
+    return () => {
+      import.meta.hot?.off('assets:update', onAssetsUpdate);
+    };
+  }, []);
+
   useEffect(() => {
     let cancelled = false;
     (async () => {

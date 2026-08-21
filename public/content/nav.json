@@ -608,9 +608,21 @@
           "children": [
             {
               "type": "doc",
-              "id": "userGuide/交换机通讯管理系统 6.0-Linux版/Web查询统计平台",
-              "title": "Web查询统计平台",
-              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版/Web查询统计平台.md"
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版/Web查询统计平台-计费",
+              "title": "Web查询统计平台-计费",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版/Web查询统计平台-计费.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版/Web查询统计平台-录音",
+              "title": "Web查询统计平台-录音",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版/Web查询统计平台-录音.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版/Web查询统计平台-整合",
+              "title": "Web查询统计平台-整合",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版/Web查询统计平台-整合.md"
             },
             {
               "type": "doc",
