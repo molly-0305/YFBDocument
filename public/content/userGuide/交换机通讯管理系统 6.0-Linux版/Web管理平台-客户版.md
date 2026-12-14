@@ -1,4 +1,4 @@
-# Web管理平台
+# Web管理平台-客户版
 
 ## 一、登录
 打开“交换机通讯管理系统WEB管理“页面，会自动打开浏览器，进入登录界面  
@@ -69,7 +69,33 @@ ht&#8203;tps://127.0.0.1:6061/Login/Index，此地址为访问计费服务器地
 输入想要查询的分机信息，点击查询即可  
 <img src="/YFBDocument/content/assets/img/userGuide/6.0/manage/CH/37.png" alt=""/><br /><br />
 ### 4、中继信息
-此模块为技术人员使用，所以不在这里进行解释
+中继配置是呼叫中心系统与外部运营商网络对接的核心配置模  
+管理员可以定义内部交换机拨打外线时的路由规则、出局码以及绑定的物理/逻辑线路  
+（1）查询  
+在中继过多的情况下，可输入需要查询的交换机名称，点击"查询"按钮即可
+<img src="/YFBDocument/content/assets/img/userGuide/6.0/manage/CH/92.png" alt=""/><br /><br />
+
+（2）添加
+点击页面左上角的"添加"按钮。  
+在弹出的表单中，选择对应的交换机名称。  
+填写中继端口（如SIPTrunk名称）和中继名称。  
+设置出局码（通常为9或0，需与话机拨号习惯一致）。  
+选择运营商名称，并填写相应的通话费率。  
+保存后，新记录将出现在列表中。  
+<img src="/YFBDocument/content/assets/img/userGuide/6.0/manage/CH/93.png" alt=""/><br /><br />
+
+（3）删除  
+勾选想要删除的中继，点击"删除"按钮，点击确定即可
+<img src="/YFBDocument/content/assets/img/userGuide/6.0/manage/CH/94.png" alt=""/><br /><br />
+
+（4）修改中继  
+&emsp;1）单条修改  
+在列表中找到需要修改的记录，点击右侧操作列的"编辑"按钮，修改完成后保存即可。  
+<img src="/YFBDocument/content/assets/img/userGuide/6.0/manage/CH/95.png" alt=""/><br /><br />
+
+&emsp;2）批量修改  
+勾选多个想要编辑的中继，点击"批量设置"，修改完成后保存即可。  
+<img src="/YFBDocument/content/assets/img/userGuide/6.0/manage/CH/96.png" alt=""/><br />
 
 ### 5、电话号码变换
 此模块为技术人员使用，所以不在这里进行解释
@@ -249,7 +275,7 @@ ht&#8203;tps://127.0.0.1:6061/Login/Index，此地址为访问计费服务器地
 举例如下图所示：  
 <img src="/YFBDocument/content/assets/img/userGuide/6.0/manage/CH/64.png" alt=""/><br /><br />
 
-
+（5）外呼风险预警   
 
 
 ## 六、录音设置
@@ -371,4 +397,7 @@ ht&#8203;tps://127.0.0.1:6061/Login/Index，此地址为访问计费服务器地
 此模块为技术人员使用，所以不在这里进行解释
 
 ### 3、手机信息库
+此模块为技术人员使用，所以不在这里进行解释
+
+### 4、数据库维护  
 此模块为技术人员使用，所以不在这里进行解释

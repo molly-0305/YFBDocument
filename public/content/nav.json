@@ -373,14 +373,32 @@
             },
             {
               "type": "category",
-              "id": "softwareInstall/交换机通讯管理系统 6.0-Linux版/德视伟业",
-              "title": "德视伟业",
+              "id": "softwareInstall/交换机通讯管理系统 6.0-Linux版/交换机配置手册",
+              "title": "交换机配置手册",
               "children": [
                 {
                   "type": "doc",
-                  "id": "softwareInstall/交换机通讯管理系统 6.0-Linux版/德视伟业/计费",
-                  "title": "计费",
-                  "file": "content/softwareInstall/交换机通讯管理系统 6.0-Linux版/德视伟业/计费.md"
+                  "id": "softwareInstall/交换机通讯管理系统 6.0-Linux版/交换机配置手册/鼎信",
+                  "title": "鼎信",
+                  "file": "content/softwareInstall/交换机通讯管理系统 6.0-Linux版/交换机配置手册/鼎信.md"
+                },
+                {
+                  "type": "doc",
+                  "id": "softwareInstall/交换机通讯管理系统 6.0-Linux版/交换机配置手册/星纵",
+                  "title": "星纵",
+                  "file": "content/softwareInstall/交换机通讯管理系统 6.0-Linux版/交换机配置手册/星纵.md"
+                },
+                {
+                  "type": "doc",
+                  "id": "softwareInstall/交换机通讯管理系统 6.0-Linux版/交换机配置手册/德视伟业",
+                  "title": "德视伟业",
+                  "file": "content/softwareInstall/交换机通讯管理系统 6.0-Linux版/交换机配置手册/德视伟业.md"
+                },
+                {
+                  "type": "doc",
+                  "id": "softwareInstall/交换机通讯管理系统 6.0-Linux版/交换机配置手册/亿联",
+                  "title": "亿联",
+                  "file": "content/softwareInstall/交换机通讯管理系统 6.0-Linux版/交换机配置手册/亿联.md"
                 }
               ]
             }
@@ -626,9 +644,15 @@
             },
             {
               "type": "doc",
-              "id": "userGuide/交换机通讯管理系统 6.0-Linux版/Web管理平台",
-              "title": "Web管理平台",
-              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版/Web管理平台.md"
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版/Web管理平台-客户版",
+              "title": "Web管理平台-客户版",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版/Web管理平台-客户版.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版/Web管理平台-技术版",
+              "title": "Web管理平台-技术版",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版/Web管理平台-技术版.md"
             },
             {
               "type": "doc",
@@ -734,6 +758,61 @@
               "id": "userGuide/交换机通讯管理系统 6.0-Linux版 EN/话务台操作指南-酒店版",
               "title": "话务台操作指南-酒店版",
               "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版 EN/话务台操作指南-酒店版.md"
+            }
+          ]
+        },
+        {
+          "type": "category",
+          "id": "userGuide/交换机通讯管理系统 6.0-Linux版 Yue",
+          "title": "交換機通訊管理系統 6.0（Linux 版）",
+          "children": [
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web查询统计平台-计费-粤语",
+              "title": "Web查詢統計平台-計費",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web查询统计平台-计费-粤语.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web查询统计平台-录音-粤语",
+              "title": "Web查詢統計平台-錄音",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web查询统计平台-录音-粤语.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web查询统计平台-整合-粤语",
+              "title": "Web查詢統計平台-整合",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web查询统计平台-整合-粤语.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web管理平台-客户版-粤语",
+              "title": "Web管理平台-客戶版",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web管理平台-客户版-粤语.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web管理平台-技术版-粤语",
+              "title": "Web管理平台-技術版",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版 Yue/Web管理平台-技术版-粤语.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版 Yue/中间件操作指南-粤语",
+              "title": "中間件操作指南",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版 Yue/中间件操作指南-粤语.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版 Yue/话务台操作指南-办公版-粤语",
+              "title": "話務台操作指南-辦公版",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版 Yue/话务台操作指南-办公版-粤语.md"
+            },
+            {
+              "type": "doc",
+              "id": "userGuide/交换机通讯管理系统 6.0-Linux版 Yue/话务台操作指南-酒店版-粤语",
+              "title": "話務台操作指南-酒店版",
+              "file": "content/userGuide/交换机通讯管理系统 6.0-Linux版 Yue/话务台操作指南-酒店版-粤语.md"
             }
           ]
         },

@@ -161,6 +161,7 @@ function buildTree(absDir, relDir) {
   const files = [];
 
   for (const e of entries) {
+    // if (e.name.startsWith('.') || e.name === '_category_.json') continue;
     if (e.name.startsWith('.') || e.name === '_category_.json') continue;
     if (e.isDirectory()) folders.push(e);
     else if (e.name.endsWith('.mdx') || e.name.endsWith('.md')) files.push(e);
@@ -201,7 +202,15 @@ function buildTree(absDir, relDir) {
     fs.writeFileSync(outAbs, md, 'utf8');
 
     const docId = path.posix.join(relDir.replace(/\\/g, '/'), stem);
+    // ================= 新增的代码开始 =================
+    // 如果文件名以下划线 _ 开头，则生成页面，但不加入左侧菜单
+    // if (f.name.startsWith('_')) {
+    //     continue; 
+    // }
+    // ================= 新增的代码结束 =================
+
     fileNodes.push({
+      
       type: 'doc',
       id: docId,
       title: title || stem,
